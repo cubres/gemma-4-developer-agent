@@ -29,3 +29,7 @@ Official scoring needs the Kaggle competition environment. Local checks cannot e
 ## Credits
 
 The 0.18 recipe is by Wilmer E. Henao. Public notebook: [Gemma and the Shape of Doubt](https://www.kaggle.com/code/prvsiyan/gemma-and-the-shape-of-doubt).
+
+## Licence
+
+Our own code is under the [MIT licence](LICENSE). Folders with their own licence or notice file keep those terms, and so do data, models and code by others.
